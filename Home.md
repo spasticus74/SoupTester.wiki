@@ -72,3 +72,14 @@ STEP 1: UR -    Moved to (422, 491)
 
 !!! player4.py has died on turn 5 at (422, 491).
 ```
+If we examine this line by line:
+
+1. The turn described,
+2. The environment passed to the agent. This will always be comma separated list of the 25 squares around the agent. In this latest version there is a new value indicating the presence of a player or predator. Note that this includes your agent, so the 13th square will ALWAYS be at least 'P1',
+3. The moves that the agent requested to be played, in this case to move down-left then move up-right,
+4. The results of attempting the first move. The move succeeded (the new coordinates are shown),
+5. The results of attempting the second move,
+6. Unfortunately the square the agent moved into was a bad one (water, desert, etc.). The agent loses 5 health points,
+7. Unfortunately the square also contained a predator which beat the agent in a fight, costing the agent another 6 health points,
+8. Agents need to eat on every turn or else they lose health. Unfortunately the agent was not successful and loses another 1 health point,
+9. The agent started the turn with 8 health points and lost 12 during this turn meaning it is now dead.
