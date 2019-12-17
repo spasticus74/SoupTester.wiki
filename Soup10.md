@@ -154,3 +154,10 @@ Certainly! You can send either a CSV file (100 rows of 100 columns) with the typ
 ### Where do I start?
 
 Start by downloading 'playerstub.py' - a very simple agent that ignores the environment passed to it and generates its moves at random. This is obviously not ideal but does correctly implement the required interface. It is recommended to do some research on pathfinding algorithms such as “_Dijkstra’s Algorithm_”, “_A*_” and “_Q learning_”.
+
+## Future development
+Upcoming features include:
+
+* Special items, such as health boosts,
+* Player specified buffs, such as increased size, speed, etc.
+* Player leaderboard
