@@ -23,3 +23,23 @@ The script must provide the following interface:
   * Returns a pipe-separated list of moves to be performed by the agent, e.g.:
     * “**myplayer.py -m ‘R015C027T2F0P0,R016C027T0F0P0, … R017C027T0F0P0’**” may return “**UL|UR**”
 
+## The Environment
+
+Data on the immediate environment surrounding the agent is provided when called with the **-m** or **–move** argument. The data will be a string describing the 25 squares surrounding the agent from the top left to the bottom right. Each square is comma separated, 10 characters long, and has the following format:
+
+* Literal “**R**” coordinate specifier – the row number, starting from the **top** of the arena,
+* Three-digit row coordinate,
+* Literal “**C**” coordinate specifier – the column, starting from the **left** of the arena,
+* Three-digit column coordinate,
+* Literal “**T**” Type specifier – there are four types of squares, see below,
+* Single-digit T value,
+* Literal “**F**” Food specifier – the amount of food available in this square,
+* Single-digit F value,
+* Literal “**P**” Player flag – indicates that a predator (or another agent) is in this square,
+* Single-digit P value
+
+E.g.: .: if provided with the following input:
+
+`“R768C446T0F0P0,R769C446T0F0P0,R770C446T0F0P0,R771C446T2F0P0,R772C446T0F0P0,R768C447T0F1P0,R769C447T0F0P0,R770C447T0F0P0,R771C447T0F0P0,R772C447T1F1P0,R768C448T2F0P0,R769C448T0F0P0,R770C448T2F0P1,R771C448T1F1P0,R772C448T0F0P0,R768C449T0F0P0,R769C449T3F0P0,R770C449T0F0P0,R771C449T0F0P0,R772C449T3F0P0,R768C450T0F0P0,R769C450T1F0P0,R770C450T1F0P0,R771C450T1F0P1,R772C450T1F2P0”,`
+
+the player agent should interpret it as:
