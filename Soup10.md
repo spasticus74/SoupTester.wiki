@@ -46,3 +46,25 @@ the player agent should interpret it as:
 
 ![Soup10_environment](https://user-images.githubusercontent.com/29670112/70954357-fe458500-20c0-11ea-822c-6706394267bf.PNG)
 
+The agent is always in the center of the environment provided – in this example the agent is currently in a Water square.
+
+## Moves
+
+Each turn the agent may make two moves. Possible moves are:
+* “**UL**” – move to the square to the upper left of the agent’s current position,
+* “**U**” – move to the square immediately above the agent’s current position
+* “**UR**” – move to the square to the upper right of the agent’s current position
+* “**L**” – move to the square to the left of the agent’s current position
+* “**R**” – move to the square to the right of the agent’s current position
+* “**DL**” – move to the square to the lower left of the agent’s current position
+* “**D**” – move to the square immediately below the agent’s current position
+* “**DR**” – move to the square to the lower right of the agent’s current position
+* “**EAT**” – eat food if available at the agent’s current position
+* “**NOP**” – take no action
+
+The agent must provide the intended moves as a pipe-separated pair, e.g.:
+* “**UL|EAT**” – move to the upper left then eat the food in that square,
+* “**R|DR**” – move to the square to the right, then move the square to the lower right of that square,
+* “**DL|NOP**” – move the lower left then wait.
+
+Agent moves are evaluated in parallel.
