@@ -151,7 +151,7 @@ There are several maps already available:
 
 ### Can I submit a map?
 
-Certainly! You can send either a CSV file (100 rows of 100 columns) with the type for each square listed, or a 110px x 100px PNG file where each pixel represents a square by its colour.
+Certainly! You can send either a CSV file (100 rows of 100 columns) with the type for each square listed, or a 100px x 100px PNG file where each pixel represents a square by its colour.
 
 ### Where do I start?
 
