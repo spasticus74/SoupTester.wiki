@@ -4,7 +4,7 @@ Soup10 is a game for programmers. To play you must write an agent to interact wi
 
 ## How do I play?
 
-Players submit their agent as a single-file script executable in a Linux environment. Entry is open to anybody.
+Players submit their agent as a single-file script. Entry is open to anybody.
 
 The agent must provide a simple interface to be called from the host program. The main purpose of the agent is to respond to input describing its environment within the game with a list of moves it wishes to take. The script is added to the game and its performance is compared to the other agents over several runs. On each turn the agent is provided with information about its immediate environment and must respond with actions to take.
 
@@ -128,6 +128,8 @@ The arena is very large, and the agents start towards the middle of it, so it’
 ### How is the game run?
 
 Participating player agents are selected, along with a map, and the number of runs to be performed. As each turn is performed a log is written for each player agent. At the end of the game summary statistics are calculated and these are shared with all players. The individual player agent logs are only shared with the player.
+
+Ten points are awarded for a win, two points for a tie. Scores are tracked on the [Soup10 leaderboard page](http://soup10game.com/leaderboard.html)
 
 ### When is the game played?
 
